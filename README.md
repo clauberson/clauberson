@@ -51,7 +51,9 @@ My work spans backend engineering, native Linux applications, security tooling a
   </tr>
 </table>
 
-### Open-source exploration
+### Open-source contributions & exploration
+
+**[Transmission](https://github.com/clauberson/transmission)** — Development fork with contributions recorded under my GitHub account: optional performance instrumentation, reproducible benchmark harnesses, network profiles, statistical KPI comparisons, performance dashboards and CI regression guardrails. The original BitTorrent client is maintained by the upstream Transmission project. No benchmark results are claimed here.
 
 **[ARTEX](https://github.com/clauberson/ARTEX)** — Community fork of a self-hosted AI-assisted security testing platform, intended for authorized environments. The upstream project combines multi-agent workflows, scope controls, and evidence-backed findings. See the repository for its original authorship and license.
 
@@ -63,6 +65,10 @@ My work spans backend engineering, native Linux applications, security tooling a
 | **Systems engineering** | Linux · C/C++ · automation · runtime performance |
 | **Security & AI engineering** | Secure software delivery · AI agents · local models · tool governance |
 | **Creative engineering** | Scientific visualization · WebGL · native games |
+
+## What's next
+
+[Open-source project roadmap](docs/open-source-roadmap.md) — exploratory plans for local AI tool governance, architecture analysis and verifiable releases. These are proposals, not released products.
 
 ## Collaboration
 
