@@ -1,11 +1,73 @@
-<h1 align="center">Hi 👋, I'm Clauberson</h1>
-<h3 align="center">Developer from Brazil</h3>
-
-- 🔭 I’m currently working on **SmartDev**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Clauberson — Software engineering, architecture, systems, security and AI" width="100%"/>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.elastic.co" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://karma-runner.github.io/latest/index.html" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/karma.svg" alt="karma" width="40" height="40"/> </a> <a href="https://www.elastic.co/kibana" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="kibana" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.rabbitmq.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<p align="center">
+  <strong>English</strong> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="https://clauberson.github.io/">Personal website</a>
+</p>
+
+## About
+
+I'm a software engineer from Brazil interested in building reliable systems, exploring software architecture, and turning technical experiments into useful open-source projects.
+
+My work spans backend engineering, native Linux applications, security tooling and interactive scientific visualization. I value clear design, reproducible results, and software that people can understand, use and improve.
+
+## Selected work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/clauberson/sistema-solar"><strong>Solar System V3</strong></a><br/>
+      <sub>SCIENTIFIC VISUALIZATION</sub><br/><br/>
+      <a href="https://github.com/clauberson/sistema-solar"><img src="https://raw.githubusercontent.com/clauberson/sistema-solar/HEAD/docs/media/demonstracao.jpg" alt="Solar System V3 demonstration preview" width="100%"/></a><br/><br/>
+      Explore an interactive 3D solar system with time controls, scientific scales, local orbital models and optional JPL Horizons synchronization.<br/><br/>
+      <code>JavaScript</code> <code>Three.js</code> <code>WebGL</code> <code>Playwright</code><br/><br/>
+      <a href="https://github.com/clauberson/sistema-solar">Source &amp; demo →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/clauberson/farol-de-nevoa"><strong>Farol de Névoa</strong></a><br/>
+      <sub>NATIVE GAME ENGINEERING</sub><br/><br/>
+      <a href="https://github.com/clauberson/farol-de-nevoa"><img src="https://raw.githubusercontent.com/clauberson/farol-de-nevoa/HEAD/docs/capturas.png" alt="Farol de Névoa gameplay screenshots" width="100%"/></a><br/><br/>
+      A native Linux 3D platformer with six stages, fixed-step physics, controller support, persistent progress and procedurally generated art and audio.<br/><br/>
+      <code>C++17</code> <code>OpenGL</code> <code>GLFW</code> <code>Linux</code><br/><br/>
+      <a href="https://github.com/clauberson/farol-de-nevoa">Source &amp; build instructions →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/clauberson/spring-boot-native"><strong>Spring Boot Native</strong></a><br/>
+      <sub>BACKEND &amp; RUNTIME ENGINEERING</sub><br/><br/>
+      A GraalVM native-image adaptation of the RealWorld Java application, demonstrating authentication, API integration and native compilation. Based on the upstream RealWorld implementation credited in the repository.<br/><br/>
+      <code>Java 17</code> <code>Spring Boot 3</code> <code>GraalVM</code><br/><br/>
+      <a href="https://github.com/clauberson/spring-boot-native">Source &amp; documentation →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/clauberson/tate"><strong>TATE — Adrift Station</strong></a><br/>
+      <sub>LOW-LEVEL SYSTEMS PROGRAMMING</sub><br/><br/>
+      A native Linux platformer prototype written in C, with three stages, a custom rendering pipeline and headless gameplay verification.<br/><br/>
+      <code>C17</code> <code>X11</code> <code>Make</code> <code>Linux</code><br/><br/>
+      <a href="https://github.com/clauberson/tate">Source &amp; build instructions →</a>
+    </td>
+  </tr>
+</table>
+
+### Open-source exploration
+
+**[ARTEX](https://github.com/clauberson/ARTEX)** — Community fork of a self-hosted AI-assisted security testing platform, intended for authorized environments. The upstream project combines multi-agent workflows, scope controls, and evidence-backed findings. See the repository for its original authorship and license.
+
+## Engineering focus
+
+| Area | Interests and technologies |
+| :--- | :--- |
+| **Software architecture & backend** | Java · Spring · APIs · distributed systems |
+| **Systems engineering** | Linux · C/C++ · automation · runtime performance |
+| **Security & AI engineering** | Secure software delivery · AI agents · local models · tool governance |
+| **Creative engineering** | Scientific visualization · WebGL · native games |
+
+## Collaboration
+
+I welcome technical feedback, issues and contributions. If a project is useful to you, explore its documentation, share your experience or open an issue with a reproducible example.
+
+<p align="center">
+  <a href="https://clauberson.github.io/"><strong>Personal website</strong></a> · <a href="https://github.com/clauberson?tab=repositories">All repositories</a>
+</p>
