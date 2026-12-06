@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Clauberson — Software engineering and open source</title>
+  <desc id="desc">A graphite and violet banner with a geometric circuit motif.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10131d"/><stop offset="1" stop-color="#211936"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#9f8bdb" stroke-opacity=".07"/></pattern>
+  </defs>
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="278" rx="17" fill="none" stroke="#a78bfa" stroke-opacity=".23"/>
+  <g font-family="system-ui,Segoe UI,Arial,sans-serif">
+    <rect x="52" y="49" width="34" height="4" rx="2" fill="url(#accent)"/>
+    <text x="98" y="56" fill="#c4b5fd" font-size="15" font-weight="600" letter-spacing="2.4">SOFTWARE ENGINEERING / OPEN SOURCE</text>
+    <text x="50" y="135" fill="#f8fafc" font-size="67" font-weight="700" letter-spacing="-2">Clauberson</text>
+    <text x="54" y="183" fill="#c4b5fd" font-size="23" font-weight="500">Architecture · Systems · Security · AI</text>
+    <text x="54" y="226" fill="#aab4c8" font-size="17">Build with purpose. Design for reliability. Share what works.</text>
+  </g>
+  <g fill="none" stroke="#a78bfa" stroke-width="1.5" stroke-opacity=".45">
+    <path d="M838 40H935L978 83H1117M775 87H878L928 137H1066L1120 191H1170M795 226H899L953 172H1013L1070 115H1167"/>
+    <path d="M862 40V87M978 83V137M1066 137V172M899 226V249"/>
+    <path d="M1021 41L1111 93V197L1021 249L931 197V93Z" stroke-opacity=".3"/>
+    <path d="M1021 68L1088 107V183L1021 222L954 183V107Z" stroke="#c4b5fd" stroke-opacity=".65"/>
+  </g>
+  <g fill="#c4b5fd">
+    <circle cx="838" cy="40" r="4"/><circle cx="978" cy="83" r="4"/><circle cx="928" cy="137" r="4"/><circle cx="1066" cy="137" r="4"/><circle cx="899" cy="226" r="4"/><circle cx="1070" cy="115" r="4"/><circle cx="1120" cy="191" r="4"/>
+  </g>
+  <path d="M1006 119L979 145L1006 171M1036 119L1063 145L1036 171M1029 111L1013 179" stroke="url(#accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
