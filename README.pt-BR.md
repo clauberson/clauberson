@@ -16,6 +16,12 @@ Desenvolvo software com foco em arquitetura, confiabilidade e soluções que pos
 | [TATE](https://github.com/clauberson/tate) | Protótipo de plataforma em C17 e X11, com testes sem servidor gráfico. |
 | [ARTEX](https://github.com/clauberson/ARTEX) | Fork comunitário de uma plataforma de testes de segurança autorizados assistidos por IA, com evidências e controles de escopo. |
 
+### Contribuições open source
+
+**[Transmission](https://github.com/clauberson/transmission)** — Fork de desenvolvimento com commits de instrumentação de desempenho, benchmarks reproduzíveis, perfis de rede, análise estatística, dashboards e controles de regressão no CI. A autoria do cliente BitTorrent original pertence ao projeto upstream.
+
+[Roadmap de novos projetos](docs/open-source-roadmap.md) (em inglês): propostas exploratórias, ainda não lançadas.
+
 ## Áreas de interesse
 
 - **Arquitetura e backend:** Java, Spring, APIs e sistemas distribuídos.
