@@ -1,6 +1,6 @@
 # Clauberson — Engenharia de software e open source
 
-[English](README.md) · **Português (Brasil)** · [Site pessoal](https://clauberson.github.io/)
+[English](README.md) · **Português (Brasil)** · [Site pessoal](https://clauberson.github.io/) · [LinkedIn](https://www.linkedin.com/in/clauberson-pinheiro-714713142/)
 
 ![Clauberson — Arquitetura, sistemas, segurança e IA](assets/profile-banner.svg)
 
@@ -10,17 +10,33 @@ Desenvolvo software com foco em arquitetura, confiabilidade e soluções que pos
 
 | Projeto | Proposta |
 | --- | --- |
-| [Sistema Solar V3](https://github.com/clauberson/sistema-solar) | Simulador astronômico 3D com Three.js, efemérides do JPL Horizons e testes de ponta a ponta. |
 | [Spring Boot Native](https://github.com/clauberson/spring-boot-native) | Adaptação do exemplo RealWorld para Java 17, Spring Boot 3 e executável nativo com GraalVM. |
+
+## Segurança e ferramentas para desenvolvedores
+
+Os três projetos são **experimentais, em pré-lançamento**, requerem Python 3.11+ e não possuem dependências de terceiros em tempo de execução.
+
+- [MCP Guardian](https://github.com/clauberson/mcp-guardian) — Inventaria aliases de servidores em uma configuração MCP JSON fornecida explicitamente, sem expor valores de ambiente, argumentos ou URLs, nem conectar-se aos servidores.
+- [Architecture Lens](https://github.com/clauberson/architecture-lens) — Produz um inventário determinístico de pacotes e imports de fontes Java selecionadas por uma heurística limitada baseada em linhas.
+- [Release Sentinel](https://github.com/clauberson/release-sentinel) — Verifica o SHA-256 de um artefato local selecionado contra um digest confiável fornecido pelo usuário e informa correspondência ou divergência.
+
+### Exploração open source
+
+**[Transmission](https://github.com/clauberson/transmission)** — Trabalho experimental em um fork de desenvolvimento: instrumentação de desempenho, benchmarks reproduzíveis, perfis de rede, análise estatística, dashboards e controles de regressão no CI. A autoria do cliente BitTorrent original pertence ao projeto upstream.
+
+**[ARTEX](https://github.com/clauberson/ARTEX)** — Fork comunitário de uma plataforma de testes de segurança autorizados assistidos por IA, com evidências e controles de escopo. Consulte a autoria original e licença no repositório.
+
+## Engenharia criativa e de sistemas
+
+| Projeto | Proposta |
+| --- | --- |
+| [Sistema Solar V3](https://github.com/clauberson/sistema-solar) | Simulador astronômico 3D com Three.js, efemérides do JPL Horizons e testes de ponta a ponta. |
 | [Farol de Névoa](https://github.com/clauberson/farol-de-nevoa) | Jogo 3D nativo para Linux em C++17, com física, seis fases e áudio gerado por código. |
 | [TATE](https://github.com/clauberson/tate) | Protótipo de plataforma em C17 e X11, com testes sem servidor gráfico. |
-| [ARTEX](https://github.com/clauberson/ARTEX) | Fork comunitário de uma plataforma de testes de segurança autorizados assistidos por IA, com evidências e controles de escopo. |
 
-### Contribuições open source
+## Próximos passos
 
-**[Transmission](https://github.com/clauberson/transmission)** — Fork de desenvolvimento com commits de instrumentação de desempenho, benchmarks reproduzíveis, perfis de rede, análise estatística, dashboards e controles de regressão no CI. A autoria do cliente BitTorrent original pertence ao projeto upstream.
-
-[Roadmap de novos projetos](docs/open-source-roadmap.md) (em inglês): propostas exploratórias, ainda não lançadas.
+[Roadmap de projetos open source](docs/open-source-roadmap.md) (em inglês): MCP Guardian, Architecture Lens e Release Sentinel são experimentais, em pré-lançamento. A expansão de capacidades e o backlog futuro permanecem propostas.
 
 ## Áreas de interesse
 
@@ -33,4 +49,4 @@ Desenvolvo software com foco em arquitetura, confiabilidade e soluções que pos
 
 Feedback técnico, sugestões, issues e contribuições são bem-vindos nos respectivos projetos. Consulte a documentação e o licenciamento de cada repositório.
 
-[GitHub](https://github.com/clauberson) · [Site pessoal](https://clauberson.github.io/)
+[GitHub](https://github.com/clauberson) · [Site pessoal](https://clauberson.github.io/) · [LinkedIn](https://www.linkedin.com/in/clauberson-pinheiro-714713142/)
