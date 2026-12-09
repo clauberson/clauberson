@@ -1,0 +1,27 @@
+name: Documentation CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate local documentation references
+        run: |
+          python3 - <<'PY'
+          import pathlib, re
+          paths = ['README.md', 'README.pt-BR.md', 'docs/open-source-roadmap.md']
+          for name in paths:
+              path = pathlib.Path(name)
+              content = path.read_text(encoding='utf-8')
+              assert content.strip(), name
+              for target in re.findall(r'\]\(([^)]+)\)|(?:src|href)="([^"]+)"', content):
+                  link = next(filter(None, target))
+                  if '://' in link or link.startswith(('#', 'mailto:')):
+                      continue
+                  assert (path.parent / link.split('#')[0]).exists(), (name, link)
+          PY
