@@ -13,7 +13,7 @@ jobs:
       - name: Validate local documentation references
         run: |
           python3 - <<'PY'
-          import pathlib, re
+          import pathlib, re, xml.etree.ElementTree as ET
           paths = ['README.md', 'README.pt-BR.md', 'docs/open-source-roadmap.md']
           for name in paths:
               path = pathlib.Path(name)
@@ -24,4 +24,12 @@ jobs:
                   if '://' in link or link.startswith(('#', 'mailto:')):
                       continue
                   assert (path.parent / link.split('#')[0]).exists(), (name, link)
+          banner = ET.parse('assets/profile-banner.svg').getroot()
+          assert banner.tag == '{http://www.w3.org/2000/svg}svg'
+          assert (banner.get('width'), banner.get('height'), banner.get('viewBox')) == ('1200', '280', '0 0 1200 280')
+          en = pathlib.Path('README.md').read_text(encoding='utf-8')
+          pt = pathlib.Path('README.pt-BR.md').read_text(encoding='utf-8')
+          repos = r'https://github\.com/clauberson/([A-Za-z0-9_.-]+)'
+          assert set(re.findall(repos, en)) == set(re.findall(repos, pt)), 'Project link parity'
+          assert 'assets/profile-banner.svg' in en and 'assets/profile-banner.svg' in pt
           PY

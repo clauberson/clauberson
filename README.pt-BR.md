@@ -6,7 +6,7 @@
 
 Desenvolvo software com foco em arquitetura, confiabilidade e soluções que possam ser estudadas, reproduzidas e aprimoradas pela comunidade.
 
-## Projetos em destaque
+## Arquitetura e engenharia de backend
 
 | Projeto | Proposta |
 | --- | --- |
@@ -20,19 +20,22 @@ Os três projetos são **experimentais, em pré-lançamento**, requerem Python 3
 - [Architecture Lens](https://github.com/clauberson/architecture-lens) — Produz um inventário determinístico de pacotes e imports de fontes Java selecionadas por uma heurística limitada baseada em linhas.
 - [Release Sentinel](https://github.com/clauberson/release-sentinel) — Verifica o SHA-256 de um artefato local selecionado contra um digest confiável fornecido pelo usuário e informa correspondência ou divergência.
 
-### Exploração open source
+## Sistemas, desempenho e exploração open source
 
 **[Transmission](https://github.com/clauberson/transmission)** — Trabalho experimental em um fork de desenvolvimento: instrumentação de desempenho, benchmarks reproduzíveis, perfis de rede, análise estatística, dashboards e controles de regressão no CI. A autoria do cliente BitTorrent original pertence ao projeto upstream.
 
 **[ARTEX](https://github.com/clauberson/ARTEX)** — Fork comunitário de uma plataforma de testes de segurança autorizados assistidos por IA, com evidências e controles de escopo. Consulte a autoria original e licença no repositório.
 
-## Engenharia criativa e de sistemas
+**[Hardened Linux Kernel](https://github.com/clauberson/linux-kernel)** — Iniciativa planejada de hardening em um fork do [Linux upstream](https://github.com/torvalds/linux). O [roadmap público](https://github.com/clauberson/linux-kernel/issues/44) prevê redução da superfície de ataque, proteção de memória, integridade e validação reproduzível de segurança. Trata-se de trabalho em planejamento; não há alegação de release endurecida ou de melhorias de segurança validadas.
+
+## Engenharia criativa
 
 | Projeto | Proposta |
 | --- | --- |
-| [Sistema Solar V3](https://github.com/clauberson/sistema-solar) | Simulador astronômico 3D com Three.js, efemérides do JPL Horizons e testes de ponta a ponta. |
+| [Sistema Solar V3](https://github.com/clauberson/sistema-solar) | Simulador astronômico 3D com Three.js, modelos orbitais locais, sincronização opcional com JPL Horizons e testes de ponta a ponta. |
 | [Farol de Névoa](https://github.com/clauberson/farol-de-nevoa) | Jogo 3D nativo para Linux em C++17, com física, seis fases e áudio gerado por código. |
 | [TATE](https://github.com/clauberson/tate) | Protótipo de plataforma em C17 e X11, com testes sem servidor gráfico. |
+| [VELOZ / 12](https://github.com/clauberson/veloz12) | Jogo original de corrida e sobrevivência pseudo-3D com seis fases, onze adversários controlados por IA e gráficos procedurais (C++17, SDL2, CMake). |
 
 ## Próximos passos
 

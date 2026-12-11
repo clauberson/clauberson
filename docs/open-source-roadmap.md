@@ -46,6 +46,10 @@
 
 **Non-goals:** promising that a passed release is vulnerability-free, embedding signing secrets or replacing established vulnerability databases.
 
+## Additional planned initiative
+
+- [Hardened Linux Kernel](https://github.com/clauberson/linux-kernel) — independent hardening initiative based on upstream Linux; see the [public planning roadmap](https://github.com/clauberson/linux-kernel/issues/44). No validated hardened release or security improvement is claimed here.
+
 ## Future backlog (proposals)
 
 - **Linux Health Center:** read-only local diagnosis of system health and hardening.

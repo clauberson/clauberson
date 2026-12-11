@@ -12,7 +12,7 @@ I'm a software engineer from Brazil interested in building reliable systems, exp
 
 My work spans backend engineering, software architecture, security tooling, native Linux applications and interactive scientific visualization. I value clear design, reproducible results, and software that people can understand, use and improve.
 
-## Selected work
+## Architecture & backend engineering
 
 <table>
   <tr>
@@ -34,13 +34,15 @@ All three projects are **experimental, pre-release**, require Python 3.11+ and h
 - [Architecture Lens](https://github.com/clauberson/architecture-lens) — Produces a deterministic package/import inventory from selected Java sources using a limited line-based heuristic.
 - [Release Sentinel](https://github.com/clauberson/release-sentinel) — Verifies the SHA-256 of a selected local artifact against a caller-supplied trusted digest and reports match or mismatch.
 
-### Open-source contributions & exploration
+## Systems, performance & open-source exploration
 
 **[Transmission](https://github.com/clauberson/transmission)** — Experimental work in a development fork: optional performance instrumentation, reproducible benchmark harnesses, network profiles, statistical KPI comparisons, performance dashboards and CI regression guardrails. The original BitTorrent client is maintained by the upstream Transmission project. No benchmark results are claimed here.
 
 **[ARTEX](https://github.com/clauberson/ARTEX)** — Community fork of a self-hosted AI-assisted security testing platform, intended for authorized environments. The upstream project combines multi-agent workflows, scope controls, and evidence-backed findings. See the repository for its original authorship and license.
 
-## Creative & systems engineering
+**[Hardened Linux Kernel](https://github.com/clauberson/linux-kernel)** — Planned hardening initiative in a fork of [upstream Linux](https://github.com/torvalds/linux). The [public roadmap](https://github.com/clauberson/linux-kernel/issues/44) targets attack-surface reduction, memory protection, integrity and reproducible security validation. This is planning-stage work; no hardened release or validated security improvements are claimed.
+
+## Creative engineering
 
 <table>
   <tr>
@@ -68,6 +70,14 @@ All three projects are **experimental, pre-release**, require Python 3.11+ and h
       A native Linux platformer prototype written in C, with three stages, a custom rendering pipeline and headless gameplay verification.<br/><br/>
       <code>C17</code> <code>X11</code> <code>Make</code> <code>Linux</code><br/><br/>
       <a href="https://github.com/clauberson/tate">Source &amp; build instructions →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/clauberson/veloz12"><strong>VELOZ / 12</strong></a><br/>
+      <sub>NATIVE GAME ENGINEERING</sub><br/><br/>
+      <a href="https://github.com/clauberson/veloz12"><img src="https://raw.githubusercontent.com/clauberson/veloz12/HEAD/previews/fase-1.png" alt="VELOZ / 12 first-stage gameplay preview" width="100%"/></a><br/><br/>
+      An original pseudo-3D racing and survival game with six stages, eleven AI rivals, procedural graphics and replayable stages.<br/><br/>
+      <code>C++17</code> <code>SDL2</code> <code>CMake</code><br/><br/>
+      <a href="https://github.com/clauberson/veloz12">Source &amp; build instructions →</a>
     </td>
   </tr>
 </table>
